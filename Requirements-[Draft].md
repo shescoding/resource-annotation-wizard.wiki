@@ -1,3 +1,4 @@
+### Phase 1:
 ## Goal(s):
 The first iteration of the resource annotation wizard should make it easy for volunteers to review and annotate accumulated content to be added to the Resources section of the site. In the future, this could be used to add new resources as they come up.
 
@@ -22,6 +23,7 @@ Any fields should be pre-populated with data if data is available in the spreads
 * Would a “Skip Resource” option be beneficial?
 * Would breaking the resources into two subsets (i.e. publications vs organizations) be meaningful/useful?
 
+### Future Phases
 ## Not Doing (yet): 
 
 * Add new URLs
