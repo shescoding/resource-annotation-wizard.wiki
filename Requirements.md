@@ -1,11 +1,16 @@
 ### Phase 1:
 ## Goal(s):
-The first iteration of the resource annotation wizard should make it easy for volunteers to review and annotate accumulated content to be added to the Resources section of the site. In the future, this could be used to add new resources as they come up.
+The first iteration of the resource annotation wizard should make it easy for volunteers to process accumulated content to be added to the Resources section of the site. In the future, this should be a part of the main site and could be used to add new resources as they come up.
+* Upload already annotated resources in a CSV format
+* Upload multiple non-annotated URLs in a CSV format
+* Complete resource annotations (full or partial)
 
 ## Key Elements:
 
 Any fields should be pre-populated with data if data is available in the spreadsheet.
 
+* **Upload CSV** Allows the annotator to upload annotated resources in a CSV
+* **Upload URLs** Allows the annotator to upload a number of URLs in CSV format for later annotation
 * **Resource Preview** Displays the resource in an iframe 
 * **Open in New Window/Tab** For mobile devices & smaller screen sizes
 * **Title Input** Title of the resource
@@ -16,16 +21,17 @@ Any fields should be pre-populated with data if data is available in the spreads
 * **Date Input** Relevant to publications
 * **Submit Resource** Marks resource annotation as complete
 * **Report Issues** Allows for the resource to be flagged If resource the down or no longer available for some reason.
-* **Resource counter** _(nice to have?)_ Counts down remaining resources to be annotated 
+* **Skip Resource** Load a random new resource if annotator would like to skip over a resource
 
 ## Questions:
 
-* Would a “Skip Resource” option be beneficial?
-* Would breaking the resources into two subsets (i.e. publications vs organizations) be meaningful/useful?
+* For Upload CSV & URLs: How should success, failure and processing time be handled/displayed?
 
 ### Future Phases
 ## Not Doing (yet): 
 
+* **Download CSV** Allows the annotator to download a CSV of fully annotated resources. Will be added if needed.
+* Individual URL annotation
 * Add new URLs
 * Automatic data fetching
 * User profiles & authentication
